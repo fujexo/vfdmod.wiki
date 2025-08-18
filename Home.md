@@ -4,15 +4,15 @@
 
 ## Table of contents
 
-* Quick start
-* PyVcp generator
-* Configuration file description
-  * Common group
-  * RS485 group
-  * Control group
-  * SpindleRpmIn group
-  * SpindleRpmOut group
-  * User parameter group
+* [Quick start](#Quick-start)
+* [PyVcp generator](#PyVcp-generator)
+* [Configuration file description](#Configuration-file-description)
+  * [Common group](#Common-group)
+  * [RS485 group](#RS485-group)
+  * [Control group](#Control-group)
+  * [SpindleRpmIn group](#SpindleRpmIn-group)
+  * [SpindleRpmOut group](#SpindleRpmOut-group)
+  * [User parameter group](#User-parameter-group)
 
 ## Quick start
 
